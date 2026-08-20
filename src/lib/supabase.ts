@@ -50,6 +50,11 @@ export const getSupabase = (): SupabaseClient | null => {
           persistSession: true,
           autoRefreshToken: true,
         },
+        global: {
+          fetch: typeof window !== 'undefined' && window.fetch 
+            ? (...args: any[]) => window.fetch(...(args as [any, any]))
+            : fetch,
+        },
       });
       currentClientUrl = url;
       currentClientKey = key;

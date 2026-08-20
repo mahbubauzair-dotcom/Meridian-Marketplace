@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Classifieds & Marketplace",
+  "description": "A premium single-seller classifieds marketplace storefront with smart search, dynamic category filters, listing comparison, and direct business inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
